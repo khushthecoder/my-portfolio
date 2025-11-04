@@ -43,3 +43,7 @@ Follow these steps to run the project on your local machine:
 ```bash
 git clone https://github.com/khushthecoder/my-portfolio.git
 cd my-portfolio
+###2️⃣ Install Dependencies
+npm install
+###3️⃣ Start the Development Server
+npm run dev
